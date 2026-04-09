@@ -24,7 +24,10 @@ This repository serves as my professional CV and technical portfolio, showcasing
 ```bash
 whoami/
 ├── CV.md              # Complete professional CV
+├── README.md          # This file
 ├── SKILLS.md          # Interactive skills matrix & visualization
+├── .gitignore         # Git ignore rules
+├── .github/           # GitHub workflows and configuration
 ├── assets/            # Images and resources
 └── scripts/           # Automation scripts
 ```
