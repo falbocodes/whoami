@@ -97,6 +97,15 @@ passion:
 
 ---
 
+## ✍️ Articles
+
+| Title | Publication | Date |
+|-------|-------------|------|
+| [Vibe Coding — Gene Kim](https://www.codemotion.com/magazine/it/dev-life-it/libri-it/vibe-coding-gene-kim/) | Codemotion Magazine | Feb 2026 |
+| [Recensione di Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in the AI Era](https://www.codemotion.com/magazine/it/dev-life-it/libri-it/recensione-di-frictionless-7-steps-to-remove-barriers-unlock-value-and-outpace-your-competition-in-the-ai-era/) | Codemotion Magazine | Mar 2026 |
+
+---
+
 ## 🌟 Highlights
 
 ```
@@ -154,7 +163,7 @@ I'm always excited to connect with fellow engineers, discuss DevOps practices, o
 
 ### *"Deeply in love with the world where Dev and Ops become DevOps"*
 
-**Last Updated:** December 2025
+**Last Updated:** April 2026
 
 ---
 

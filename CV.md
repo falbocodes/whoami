@@ -179,6 +179,12 @@ Foundational computer science education
 
 ---
 
+## Publications & Writing
+
+Contributing articles to **Codemotion Magazine** on DevOps, technology insights, and industry trends.
+
+---
+
 ## Professional Philosophy
 
 I believe in continuous learning and experimentation. My favorite quote reflects my approach to engineering: **"It's not a mistake, just a failed experiment"** - embracing failure as a path to innovation and improvement.
@@ -192,4 +198,4 @@ I'm passionate about:
 
 ---
 
-*Last updated: December 2025*
+*Last updated: April 2026*
